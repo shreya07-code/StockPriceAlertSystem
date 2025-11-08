@@ -1,0 +1,14 @@
+# Ignore build/output folders
+bin/
+obj/
+
+# Ignore CodeBlocks layout/user files
+*.layout
+*.depend
+
+# Ignore executables
+*.exe
+
+# Ignore temporary files
+*.o
+*.log
